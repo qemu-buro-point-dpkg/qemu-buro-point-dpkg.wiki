@@ -6,10 +6,10 @@ preseeding/metapacket/VM/selfdistriprojekt project
 todo: * communicate about tdd, 
 * agree on a Suite for this project: the definite design goals: default: setup an 1.vm image/2.machine with a certain set of packages and a custom configuration, internet access (given ethernet lan), non interactively, using preseeding Debian installation howto appendix B, making use of the technique of meta-packages, unit tests of "reproducing recipes" or commandline scripts
 * implement preceding python tests
-* explaining each others the status quo findings
+* --explaining each others the status quo findings
 * demonstrating each others the interim results
 * agreeing on timelines 
-* having fun installing manually any preseeding examples with debian testing
+* --having fun installing manually using any preseeding with debian testing
 
 
 
