@@ -9,12 +9,13 @@ todo: * communicate about tdd,
 * --explaining each others the status quo findings
 * demonstrating each others the interim results
 * agreeing on timelines 
-* --having fun installing manually using any preseeding with debian testing
+* --having fun installing manually using any preseeding with debian testing: [apb](https://www.debian.org/releases/jessie/i386/apb.html.en) Using a ordinary donwloaded image on CD,  **most cheap**: Installation method: "file" and/or B.2.2. Using boot parameters to preseed questions
 
 
 
 
 Design goals: 
+
 -fill a market gap: Software for nobody self standing persons: Give them the opportunity to reproduce/recover their defined work surrounding in a non interactive way.
 
--fill with that a pretended deprivation gap for a group of individuals, (this means at least "undivided", fully respect costumer, consumer in one_ person) in a surrounding of a competing industry or "rackets" (Keyword free software fascism, not quite fight but a challenge) 
+-fill with that a pretended deprivation gap for a group of individuals, (this means at least "undivided", to fully respect costumer and consumer in one_ person) in a surrounding of a competing industry or "rackets".(Keyword free software fascism, not quite fight but a challenge) 
